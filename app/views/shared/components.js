@@ -47,13 +47,13 @@ function makeHead(title = "NBA -> Todoist Schedule Import") {
 function makeFooter() {
 	return `
 		<footer>
-			<div>&copy; Nikhil Nathwani</div>
+			<div>&copy; Nik Nathwani</div>
 			|
-			<a target="_blank" href="https://nikhilnathwani.com">Other Work</a>
+			<a target="_blank" href="https://niknathwani.com">Other Work</a>
 			|
 			<a
 				target="_blank"
-				href="https://github.com/nikhilNathwani/Todoist-NBA-Schedule-Saver"
+				href="https://github.com/nikhilNathwani/Todoist-NBA-Schedule-Import"
 				>GitHub</a
 			>
 		</footer>`;
