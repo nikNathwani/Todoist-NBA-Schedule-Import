@@ -53,7 +53,7 @@ function makeFooter() {
 			|
 			<a
 				target="_blank"
-				href="https://github.com/nikhilNathwani/Todoist-NBA-Schedule-Import"
+				href="https://github.com/nikNathwani/Todoist-NBA-Schedule-Import"
 				>GitHub</a
 			>
 		</footer>`;
